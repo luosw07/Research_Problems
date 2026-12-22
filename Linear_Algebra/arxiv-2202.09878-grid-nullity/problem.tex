@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=170mm,paperheight=220mm,left=19mm,right=19mm,top=16mm,bottom=15mm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.09}
+\begin{document}
+{\small\textsc{Linear Algebra}\hfill Problem 22\par}
+\vspace{1pt}\hrule height .45pt
+\vspace{12pt}
+{\raggedright\fontsize{18}{21}\selectfont\bfseries Nullity on a square grid\par}
+\vspace{6pt}
+For each positive integer $n$, form the graph on $\{1,\ldots,n\}^2$ in which two sites are adjacent exactly when their Manhattan distance is one. Let $A_n$ be its adjacency matrix.
+
+Over the field $\mathbb F_2$, set
+
+\[
+d_n=\dim\ker(A_n+I_{n^2}),\qquad \delta_n=d_{2n+1}-2d_n.
+\]
+
+The second expression uses ordinary integer arithmetic.
+
+\par\addvspace{10pt}\textbf{Problem.}\enspace Determine whether each of the following holds for every $n\ge 1$:
+
+\[
+\delta_n\in\{0,2\},\qquad \delta_{2n+1}=\delta_n.
+\]
+
+Justify both conclusions.
+\par\vfill
+\hrule height .3pt\vspace{4pt}
+{\footnotesize Give a self-contained argument. State any results you invoke precisely. Separate proved claims from unresolved steps and computational observations.\par}
+\end{document}
