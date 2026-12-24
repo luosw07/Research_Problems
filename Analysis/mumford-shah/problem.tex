@@ -1,0 +1,35 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026.pdf}
+\begin{document}
+\sheet{02}{Calculus of Variations}{366}{Interior regularity of planar Mumford–Shah minimizers}
+Let $\Omega\subset\R^2$ be a bounded Lipschitz domain and let
+$g\in L^\infty(\Omega)$ be real-valued. An admissible pair consists of
+a relatively closed set $K\subset\Omega$ with $\mathcal H^1(K)<\infty$
+and a function $u\in L^2(\Omega)$ with
+$u|_{\Omega\setminus K}\in W^{1,2}(\Omega\setminus K)$.
+For each open $V\Subset\Omega$, define
+\[
+ F_g(u,K;V)=\int_{V\setminus K}|\nabla u|^2\dd x
+ +\mathcal H^1(K\cap V)+\int_V |u-g|^2\dd x .
+\]
+Here $\mathcal H^1$ denotes one-dimensional Hausdorff measure and
+$V\Subset\Omega$ means that $\overline V$ is compact in $\Omega$.
+
+Assume $F_g(u,K;V)\le F_g(w,L;V)$ for every such $V$ and every
+admissible pair $(w,L)$ for which
+\[
+ (L\mathbin{\triangle}K)\cup\operatorname{ess\,supp}(w-u)\Subset V.
+\]
+Assume also that every disk centered on $K$ and compactly contained
+in $\Omega$ meets $K$ in a set of positive $\mathcal H^1$ measure.
+
+\task[Local structure] Prove that near each $x\in K$, the set $K$ is
+a single embedded arc passing through $x$, a single arc ending at $x$,
+or three embedded arcs meeting only at $x$ at pairwise angles of
+$120^\circ$. The arcs must be $C^{1,\alpha}$ for some $\alpha>0$.
+
+\task[Local finiteness] Prove that for every open $U\Subset\Omega$,
+only finitely many connected components of $K$ meet $U$.
+\end{document}

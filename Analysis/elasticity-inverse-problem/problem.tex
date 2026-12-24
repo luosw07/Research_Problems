@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Global-Uniqueness-for-the-Smooth-Isotropic-Elasticity-Inverse-Problem-September-24-2026/article.pdf}
+\begin{document}
+\sheet{05}{Inverse Problems}{372}{Recovering the Lamé moduli from boundary measurements}
+Let $\Omega\subset\R^3$ be a bounded connected domain with smooth
+boundary. Let $\lambda,\mu\in C^\infty(\overline\Omega;\R)$ satisfy
+$\mu>0$ and $3\lambda+2\mu>0$ on $\overline\Omega$.
+For a displacement $u:\Omega\to\R^3$, define the strain and stress by
+\[
+ e(u)=\tfrac12\big(\nabla u+(\nabla u)^{\mathsf T}\big),\qquad
+ \sigma_{\lambda,\mu}(u)=\lambda(\operatorname{div}u)I+2\mu e(u).
+\]
+
+For each boundary displacement $f\in H^{1/2}(\partial\Omega;\R^3)$,
+let $u_f\in H^1(\Omega;\R^3)$ be the unique weak solution of
+\[
+ \operatorname{div}\sigma_{\lambda,\mu}(u_f)=0\quad\text{in }\Omega,
+ \qquad u_f|_{\partial\Omega}=f.
+\]
+The displacement-to-traction map $\Lambda_{\lambda,\mu}$ sends $f$
+to the boundary force $\sigma_{\lambda,\mu}(u_f)\nu$, where $\nu$
+is the outward unit normal. More precisely, for boundary data $g$,
+\[
+ \langle\Lambda_{\lambda,\mu}f,g\rangle
+ =\int_\Omega \sigma_{\lambda,\mu}(u_f):e(v_g)\dd x ,
+\]
+where $v_g$ is any $H^1$ extension of $g$ and
+$A:B=\operatorname{tr}(A^{\mathsf T}B)$.
+
+\task Let $(\lambda_1,\mu_1)$ and $(\lambda_2,\mu_2)$ satisfy the
+assumptions above. Prove that equality of the full boundary maps
+$\Lambda_{\lambda_1,\mu_1}=\Lambda_{\lambda_2,\mu_2}$ implies
+\[
+ \lambda_1=\lambda_2\quad\text{and}\quad\mu_1=\mu_2
+ \qquad\text{throughout }\Omega.
+\]
+No prior agreement of the coefficients near the boundary is assumed.
+\end{document}
