@@ -1,26 +1,14 @@
 \documentclass[11pt]{article}
-\usepackage[paperwidth=170mm,paperheight=220mm,left=19mm,right=19mm,top=16mm,bottom=15mm]{geometry}
-\usepackage{amsmath,amssymb}
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{6pt}
-\linespread{1.09}
+\input{../../layout.tex}
 \begin{document}
-{\small\textsc{Combinatorics}\hfill Problem 43\par}
-\vspace{1pt}\hrule height .45pt
-\vspace{12pt}
-{\raggedright\fontsize{18}{21}\selectfont\bfseries A uniformly chosen independent set\par}
-\vspace{6pt}
+\sheet{06}{Combinatorics}{1606.01043v2}{A uniformly chosen independent set}
 Let $G$ be a finite simple graph on $n$ vertices with no triangles and maximum degree $d\ge 2$. Choose $I$ uniformly from all independent vertex sets of $G$, including the empty set. Write $\log$ for the natural logarithm.
 
-\par\addvspace{10pt}\textbf{Problem.}\enspace For each $\varepsilon>0$, is there a $d_0$ such that every such graph with $d\ge d_0$ satisfies
+\task For each $\varepsilon>0$, is there a $d_0$ such that every such graph with $d\ge d_0$ satisfies
 
 \[
 \mathbb E|I|\ge (1-\varepsilon)\frac{n\log d}{d}\,?
 \]
 
 Prove the bound or rigorously disprove it.
-\par\vfill
-\hrule height .3pt\vspace{4pt}
-{\footnotesize Give a self-contained argument. State any results you invoke precisely. Separate proved claims from unresolved steps and computational observations.\par}
 \end{document}

@@ -1,28 +1,16 @@
 \documentclass[11pt]{article}
-\usepackage[paperwidth=170mm,paperheight=220mm,left=19mm,right=19mm,top=16mm,bottom=15mm]{geometry}
-\usepackage{amsmath,amssymb}
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{6pt}
-\linespread{1.09}
+\input{../../layout.tex}
 \begin{document}
-{\small\textsc{Probability}\hfill Problem 41\par}
-\vspace{1pt}\hrule height .45pt
-\vspace{12pt}
-{\raggedright\fontsize{18}{21}\selectfont\bfseries Connectivity in two graph layers\par}
-\vspace{6pt}
+\sheet{35}{Probability}{2410.02545v1}{Connectivity in two graph layers}
 Take two copies of a finite connected simple undirected graph $G$ with at least two vertices, called layers 0 and 1. Fix any subset $T$ of the base vertices. For each $x\in T$ add a permanently open edge joining its two copies. There are no other edges between layers.
 
 Open each edge within either layer independently with probability $1/2$. Write $x_a$ for the copy of $x$ in layer $a$ and $u\leftrightarrow v$ for connection by an open path.
 
-\par\addvspace{10pt}\textbf{Problem.}\enspace Is it true for all allowed choices and all distinct base vertices $x,y$ that
+\task Is it true for all allowed choices and all distinct base vertices $x,y$ that
 
 \[
 \Pr(x_0\leftrightarrow y_0)\ \ge\ \Pr(x_0\leftrightarrow y_1)\,?
 \]
 
 Prove the statement or give a rigorous counterexample.
-\par\vfill
-\hrule height .3pt\vspace{4pt}
-{\footnotesize Give a self-contained argument. State any results you invoke precisely. Separate proved claims from unresolved steps and computational observations.\par}
 \end{document}

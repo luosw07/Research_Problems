@@ -1,17 +1,7 @@
 \documentclass[11pt]{article}
-\usepackage[paperwidth=170mm,paperheight=220mm,left=19mm,right=19mm,top=16mm,bottom=15mm]{geometry}
-\usepackage{amsmath,amssymb}
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{6pt}
-\linespread{1.09}
-\setlength{\emergencystretch}{2em}
+\input{../../layout.tex}
 \begin{document}
-{\small\textsc{Linear Algebra}\hfill Problem 47\par}
-\vspace{1pt}\hrule height .45pt
-\vspace{12pt}
-{\raggedright\fontsize{18}{21}\selectfont\bfseries Equality for doubly stochastic matrices\par}
-\vspace{6pt}
+\sheet{23}{Linear Algebra}{2503.09542v3}{Equality for doubly stochastic matrices}
 Let $A=(a_{ij})$ range over real $4\times4$ matrices with nonnegative entries and all row and column sums equal to one. Define
 
 \[
@@ -20,8 +10,5 @@ M(A)=\max_{\pi\in S_4}\sum_{i=1}^4 a_{i,\pi(i)},\qquad Q(A)=\sum_{i,j=1}^4 a_{ij
 
 Two matrices are equivalent if one can be obtained from the other by independently permuting rows and columns. Transposition is not an additional allowed operation.
 
-\par\addvspace{10pt}\textbf{Problem.}\enspace Determine the exact number of equivalence classes for which $M(A)=Q(A)$. Prove completeness and justify the handling of equivalent matrices. If you use enumeration, make the computation reproducible.
-\par\vfill
-\hrule height .3pt\vspace{4pt}
-{\footnotesize Give a self-contained argument. State any results you invoke precisely. Separate proved claims from unresolved steps and computational observations.\par}
+\task Determine the exact number of equivalence classes for which $M(A)=Q(A)$. Prove completeness and justify the handling of equivalent matrices. If you use enumeration, make the computation reproducible.
 \end{document}

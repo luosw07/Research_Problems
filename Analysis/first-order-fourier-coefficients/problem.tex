@@ -1,16 +1,9 @@
 \documentclass[11pt]{article}
-\usepackage[paperwidth=170mm,paperheight=220mm,left=19mm,right=19mm,top=16mm,bottom=15mm]{geometry}
-\usepackage{amsmath,amssymb}
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{6pt}
-\linespread{1.09}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Unbounded-Violations-of-the-Square-Root-Degree-Bound-September-26-2026/Unbounded-Violations-of-the-Square-Root-Degree-Bound-September-26-2026.pdf}
 \begin{document}
-{\small\textsc{Analysis}\hfill Problem 48\par}
-\vspace{1pt}\hrule height .45pt
-\vspace{12pt}
-{\raggedright\fontsize{18}{21}\selectfont\bfseries First-order Fourier coefficients\par}
-\vspace{6pt}
+\sheet{03}{Analysis}{192}{First-order Fourier coefficients}
 Let $n\ge1$ and $f:\{-1,1\}^n\to\{-1,1\}$ be nonconstant. For $X$ uniform on the sign cube define
 
 \[
@@ -19,14 +12,11 @@ Let $n\ge1$ and $f:\{-1,1\}^n\to\{-1,1\}$ be nonconstant. For $X$ uniform on the
 
 Write $\deg(f)$ for the degree of the unique real multilinear polynomial representing $f$ on the cube.
 
-\par\addvspace{10pt}\textbf{Problem.}\enspace Is there an absolute constant $C>0$ such that for every $n$ and every such $f$,
+\task Is there an absolute constant $C>0$ such that for every $n$ and every such $f$,
 
 \[
 \sum_{i=1}^n\widehat f(\{i\})\le C\sqrt{\deg(f)}\,?
 \]
 
 Prove or disprove the assertion.
-\par\vfill
-\hrule height .3pt\vspace{4pt}
-{\footnotesize Give a self-contained argument. State any results you invoke precisely. Separate proved claims from unresolved steps and computational observations.\par}
 \end{document}
