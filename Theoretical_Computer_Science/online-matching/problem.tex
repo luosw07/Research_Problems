@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=170mm,paperheight=220mm,left=19mm,right=19mm,top=16mm,bottom=15mm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.09}
+\begin{document}
+{\small\textsc{Theoretical Computer Science}\hfill Problem 52\par}
+\vspace{1pt}\hrule height .45pt
+\vspace{12pt}
+{\raggedright\fontsize{18}{21}\selectfont\bfseries Matching with independent arrivals\par}
+\vspace{6pt}
+An online algorithm knows a finite set $L$, a positive horizon $m$, and a probability law on subsets of $L$. At each of $m$ steps a new right vertex arrives. Its neighbors in $L$ are sampled independently from that same law and then revealed.
+
+Immediately match it to one unused neighbor or discard it permanently. The algorithm may randomize. Let $M$ be its final matching size and $M^*$ the maximum matching size if all arrivals were visible in advance. Consider only inputs with $\mathbb E[M^*]>0$.
+
+\par\addvspace{10pt}\textbf{Problem.}\enspace Decide whether every algorithm and every $\varepsilon>0$ admit an input $(L,m,\text{law})$ such that
+
+\[
+\frac{\mathbb E[M]}{\mathbb E[M^*]}\le 1-e^{1-e}+\varepsilon.
+\]
+
+Expectations include the arrivals and any algorithmic randomness. Prove your answer.
+\par\vfill
+\hrule height .3pt\vspace{4pt}
+{\footnotesize Give a self-contained argument. State any results you invoke precisely. Separate proved claims from unresolved steps and computational observations.\par}
+\end{document}
