@@ -1,6 +1,6 @@
 # Research Problems
 
-46 research problems in seven fields. Each title opens a one-page English statement. Select its number to browse the problem folder.
+45 research problems in seven fields. Each title opens a one-page English statement. Select its number to browse the problem folder.
 
 ## Browse by field
 
@@ -10,7 +10,7 @@
 - [Mathematical Physics](#mathematical-physics) (7)
 - [Number Theory](#number-theory) (2)
 - [Probability](#probability) (9)
-- [Theoretical Computer Science](#theoretical-computer-science) (8)
+- [Theoretical Computer Science](#theoretical-computer-science) (7)
 
 Within each field, problems are ordered by manuscript length. Linked page counts open local copies of the papers. The **Source** column links to the original manuscripts or versioned arXiv records.
 
@@ -93,7 +93,6 @@ Within each field, problems are ordered by manuscript length. Linked page counts
 | [43](Theoretical_Computer_Science/unit-job-scheduling/) | [Unit jobs on three identical machines](Theoretical_Computer_Science/unit-job-scheduling/problem.pdf) | [TeX](Theoretical_Computer_Science/unit-job-scheduling/problem.tex) | [22](Theoretical_Computer_Science/unit-job-scheduling/openai.pdf) | [OpenAI #124](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026/paper.pdf) · [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/124.md) |
 | [44](Theoretical_Computer_Science/bin-packing/) | [The additive gap in bin packing](Theoretical_Computer_Science/bin-packing/problem.pdf) | [TeX](Theoretical_Computer_Science/bin-packing/problem.tex) | [26](Theoretical_Computer_Science/bin-packing/openai.pdf) | [OpenAI #118](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026.pdf) · [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/118.md) |
 | [45](Theoretical_Computer_Science/binary-information/) | [A binary summary of noisy bits](Theoretical_Computer_Science/binary-information/problem.pdf) | [TeX](Theoretical_Computer_Science/binary-information/problem.tex) | [29](Theoretical_Computer_Science/binary-information/openai.pdf) | [OpenAI #119](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Sharp-binary-information-contraction-on-the-discrete-cube-September-24-2026/main.pdf) · [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/119.md) |
-| [46](Theoretical_Computer_Science/online-matching/) | [Matching with independent arrivals](Theoretical_Computer_Science/online-matching/problem.pdf) | [TeX](Theoretical_Computer_Science/online-matching/problem.tex) | 36 | [arXiv 2504.14251v2](https://arxiv.org/abs/2504.14251v2) |
 
 ## Adding a problem
 
@@ -105,6 +104,6 @@ Run `make` from the repository root with TeX Live, New TX, latexmk and Make inst
 
 ## Sources
 
-The collection includes 41 problems adapted from [OpenAI Math](https://github.com/openai/math) and 5 from arXiv. OpenAI numbers identify result families. Problem 09 draws on two manuscripts, one on graphs and one on hypergraphs. The 36 bundled manuscripts from OpenAI Math are reproduced unchanged under the [Apache License 2.0](LICENSE-OpenAI).
+The collection includes 41 problems adapted from [OpenAI Math](https://github.com/openai/math) and 4 from arXiv. OpenAI numbers identify result families. Problem 09 draws on two manuscripts, one on graphs and one on hypergraphs. The 36 bundled manuscripts from OpenAI Math are reproduced unchanged under the [Apache License 2.0](LICENSE-OpenAI).
 
 [Previous 20-problem selection](https://github.com/luosw07/Research_Problems/tree/32761a8623be2a7d2154e8ede070667973766acb)
